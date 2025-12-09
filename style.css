@@ -1,0 +1,19 @@
+/*
+Theme Name: UAN - Urban Alternative Network
+Theme URI: https://uaninsl.lovable.app/
+Author: UAN Team
+Author URI: https://uaninsl.lovable.app/
+Description: A dark-themed WordPress theme for Second Life's alternative community. Features Gothic, cyberpunk, and BDSM aesthetics with custom post types for listings and events.
+Version: 1.0.0
+Requires at least: 5.0
+Tested up to: 6.4
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: uan
+Tags: dark, gothic, cyberpunk, directory, events, custom-post-types, second-life
+
+This theme is designed to work as a headless CMS backend for the UAN React frontend.
+*/
+
+/* This file is required for WordPress theme recognition but styles are handled by the React frontend */
